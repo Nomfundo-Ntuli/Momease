@@ -1,0 +1,12 @@
+{
+  "name": "momease-frontend",
+  "version": "1.0.0",
+  "description": "Frontend for Momease App - UI/UX Components and Screens",
+  "type": "module",
+  "scripts": {
+    "start": "live-server"
+  },
+  "dependencies": {},
+  "devDependencies": {}
+}
+

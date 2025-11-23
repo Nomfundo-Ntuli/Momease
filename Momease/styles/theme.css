@@ -1,0 +1,9 @@
+:root {
+    --primary: #ff69b4;
+    --secondary: #6c63ff;
+    --text-dark: #222;
+    --text-light: #777;
+    --card-bg: #fff;
+
+    --radius: 12px;
+}

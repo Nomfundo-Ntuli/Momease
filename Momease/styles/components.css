@@ -1,0 +1,43 @@
+.btn {
+    padding: 12px 20px;
+    background: var(--primary);
+    color: white;
+    border: none;
+    border-radius: var(--radius);
+    cursor: pointer;
+}
+
+.card {
+    background: var(--card-bg);
+    padding: 20px;
+    border-radius: var(--radius);
+    margin: 15px 0;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.tracker {
+    padding: 15px;
+    background: var(--secondary);
+    color: white;
+    border-radius: var(--radius);
+    margin-bottom: 20px;
+}
+
+.chatbot {
+    padding: 20px;
+    background: #f1f1f1;
+    border-radius: var(--radius);
+}
+
+.tabs {
+    display: flex;
+    gap: 10px;
+}
+
+.tab-item {
+    padding: 10px;
+    border: none;
+    background: #ddd;
+    border-radius: var(--radius);
+    cursor: pointer;
+}
